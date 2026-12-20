@@ -5,6 +5,8 @@ DirectX 12 の **DirectX Raytracing (DXR)** を使った、最小構成のレイ
 
 ![screenshot](docs/screenshot.png)
 
+解説記事: [DirectX 12でレイトレーシング（DXR）を実装する（RayGen・ClosestHit・Missで鏡面反射を描く）](https://massie0414.com/index.php/game_production/directx/directx12/18480/)
+
 ## 仕組み
 
 ```
